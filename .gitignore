@@ -1,0 +1,57 @@
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+backend.hcl
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ansible
+*.retry
+.vault_pass
+.vault_password
+vault-password.txt
+*.vault-pass
+ansible/inventory/generated.ini
+ansible/inventory/generated.yml
+
+# Environment variables
+.env
+.env.*
+!.env.example
+!*.env.example
+
+# Credentials and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+.aws/
+
+# Generated logs and backups
+*.log
+*.sql
+*.sql.gz
+backups/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Operating system and editors
+.DS_Store
+.idea/
+.vscode/
